@@ -198,3 +198,9 @@ horizon      rows            SQL         Pandas
 next         3286    0.047373793    0.047373793
 same         3283    0.237505133    0.237505133
 ```
+## Run the notebook
+
+Open `Part_4_SQL.ipynb` from the Part 4 folder with NumPy and Pandas available. Keep the SQL files next to the notebook and the four input CSVs in `data/`. Run the cells in order to build the SQLite database, execute the queries, and check the results against Pandas.
+## Next-day return check
+
+A next-day return needs a valid close on both the sentiment day and the following day. The SQL matches the same coin at `day_no + 1`, so a missing day cannot turn a multi-day price move into a one-day return. SQL and Pandas agreed on all 3,286 next-day rows.
