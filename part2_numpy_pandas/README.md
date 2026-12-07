@@ -51,3 +51,6 @@ XRP maximum drawdown -0.7835016669591156
 Mean pairwise correlation on common dates 0.4304555158788711 dates 424
 Calendar, lag and gap assertions passed
 ```
+## Run the notebook
+
+Open `Part_2.ipynb` from the Part 2 folder with NumPy and Pandas available. Keep the five input CSVs in `data/` and run the cells in order. The notebook builds the 4,368-row coin-day table and saves the SQL input files in `exports/`.
