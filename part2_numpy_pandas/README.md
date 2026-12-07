@@ -54,3 +54,6 @@ Calendar, lag and gap assertions passed
 ## Run the notebook
 
 Open `Part_2.ipynb` from the Part 2 folder with NumPy and Pandas available. Keep the five input CSVs in `data/` and run the cells in order. The notebook builds the 4,368-row coin-day table and saves the SQL input files in `exports/`.
+## SQL exports
+
+The four output files are `coins.csv`, `prices_daily.csv`, `daily_sentiment.csv`, and `posts_scored.csv`. The price export contains valid price rows only. The three-post threshold is applied during analysis, so the daily sentiment export also includes days with fewer than three human posts.
