@@ -186,3 +186,6 @@ Volatility regimes with date-cluster 95% bounds
 turbulent 1103 0.023738 -0.033287 0.084495
 Rolling 90-day min/max -0.03538543851810702 0.1072981303701019
 ```
+## Run the notebook
+
+Open `Part_3.ipynb` from the Part 3 folder with NumPy, Pandas, Matplotlib, and Seaborn available. Keep the input CSVs in `data/` and run the cells in order. The nine charts are saved in `charts/`.
