@@ -10,3 +10,6 @@ My example is “not very bullish.” The word “bullish” scores 2, “very�
 ## Run the notebook
 
 Open `Part_1.ipynb` from the Part 1 folder with Pandas available. Keep the five CSVs in the `data/` folder next to the notebook. Run the cells in order to reproduce the cleaning counts and scorer tests.
+## Sentiment coverage
+
+The starter lexicon matched at least one word in 53.9% of English posts. After adding slang and emoji, coverage rose to 67.7%. More posts received a score, but that alone does not show that the scores were more accurate.
